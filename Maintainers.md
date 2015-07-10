@@ -15,4 +15,4 @@
 
 * chhapil (Unofficial JB 8.45)
 * gsstudios (Unofficial KK 10.45 and LP 11.0)
-* Lysergic Acid (For Source and fixes)
+* Lysergic Acid (Initramfs fixes and etc)
