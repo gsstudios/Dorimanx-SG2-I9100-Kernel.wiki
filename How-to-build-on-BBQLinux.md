@@ -39,15 +39,14 @@ to start it, and to make it start always at boot
 sudo systemctl enable sshd.service
 ssh is online now :)
 
-Install normal text editor!
-sudo pacman -S vim
-export EDITOR=/usr/bin/vi
-sudo rm /usr/bin/vi
-sudo cp /usr/bin/vim /usr/bin/vi
-echo "syntax on" > $HOME/.vimrc
-echo "colo elflord" >> $HOME/.vimrc
-echo "export EDITOR=vi" >> ~/.bashrc
-***
+`Install normal text editor!`
+`sudo pacman -S vim`
+`export EDITOR=/usr/bin/vi`
+`sudo rm /usr/bin/vi`
+`sudo cp /usr/bin/vim /usr/bin/vi`
+`echo "syntax on" > $HOME/.vimrc`
+`echo "colo elflord" >> $HOME/.vimrc`
+`echo "export EDITOR=vi" >> ~/.bashrc`
 
 
 setup git to help you to work :)
