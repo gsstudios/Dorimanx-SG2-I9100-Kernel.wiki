@@ -1,5 +1,5 @@
-You can build this kernel easily on BBQLinux (http://www.bbqlinux.org/), an Arch based distro for Android Devs.
-Install it and simply do these commands:
+=== You can build this kernel easily on BBQLinux (http://www.bbqlinux.org/), an Arch based distro for Android Devs.
+=== Install it and simply do these commands:
 
 Use 64BIT installation or build will fail!!!
 
