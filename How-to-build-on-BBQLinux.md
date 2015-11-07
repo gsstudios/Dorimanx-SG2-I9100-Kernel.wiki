@@ -47,6 +47,8 @@ sudo cp /usr/bin/vim /usr/bin/vi
 echo "syntax on" > $HOME/.vimrc
 echo "colo elflord" >> $HOME/.vimrc
 echo "export EDITOR=vi" >> ~/.bashrc
+***
+
 
 setup git to help you to work :)
 cd ~/samsung-i9100/Dorimanx-SG2-I9100-Kernel
