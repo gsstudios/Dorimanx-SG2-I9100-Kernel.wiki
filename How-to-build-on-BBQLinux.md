@@ -1,19 +1,19 @@
-You can build this kernel easily on BBQLinux (http://www.bbqlinux.org/), an Arch based distro for Android Devs.
-Install it and simply do these commands:
+# You can build this kernel easily on BBQLinux (http://www.bbqlinux.org/), an Arch based distro for Android Devs.
+# Install it and simply do these commands:
 
-Use 64BIT installation or build will fail!!!
+# Use 64BIT installation or build will fail!!!
 
 To compile you need:
-sudo pacman -S bc
+* sudo pacman -S bc
 
 set your shell to bash
-chsh -s /bin/bash YOUR-USER(best if it will be root)
+* chsh -s /bin/bash YOUR-USER(best if it will be root)
 
 set permissions on temp!
-sudo chmod -R 777 /tmp
+* sudo chmod -R 777 /tmp
 
 Clean TMP
-sudo rm -rf /tmp/*
+* sudo rm -rf /tmp/*
 
 To clone this repo
 * mkdir ~/samsung-i9100
@@ -22,14 +22,14 @@ To clone this repo
 * git clone https://github.com/dorimanx/initramfs3.git
 
 allow access for login as root to ssh
-vi /etc/ssh/sshd_config
+* vi /etc/ssh/sshd_config
 
 look for
-PermitRootLogin yes
+* PermitRootLogin yes
 
 uncomment
-PermitRootLogin yes
-save file. (shift :wq)
+* PermitRootLogin yes
+* save file. (shift :wq)
 
 To enable SSH access to machine:
 * open terminal
