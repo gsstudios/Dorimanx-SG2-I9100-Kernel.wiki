@@ -1,5 +1,5 @@
-=== You can build this kernel easily on BBQLinux (http://www.bbqlinux.org/), an Arch based distro for Android Devs.
-=== Install it and simply do these commands:
+You can build this kernel easily on BBQLinux (http://www.bbqlinux.org/), an Arch based distro for Android Devs.
+Install it and simply do these commands:
 
 Use 64BIT installation or build will fail!!!
 
@@ -16,10 +16,10 @@ Clean TMP
 sudo rm -rf /tmp/*
 
 To clone this repo
-mkdir ~/samsung-i9100
-cd ~/samsung-i9100
-git clone https://github.com/dorimanx/Dorimanx-SG2-I9100-Kernel.git
-git clone https://github.com/dorimanx/initramfs3.git
+*mkdir ~/samsung-i9100
+*cd ~/samsung-i9100
+*git clone https://github.com/dorimanx/Dorimanx-SG2-I9100-Kernel.git
+*git clone https://github.com/dorimanx/initramfs3.git
 
 allow access for login as root to ssh
 vi /etc/ssh/sshd_config
